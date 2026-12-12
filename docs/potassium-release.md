@@ -290,6 +290,8 @@ end
 Run `brew style Formula/potassium.rb`, then commit and push the formula. In a
 clean client or tap checkout, update the tap, fetch the release, then install
 or upgrade it. Confirm the installed executable reports the release version.
+Homebrew 7 may require trust on a fresh checkout. After reviewing the published
+formula, grant trust to this formula with `brew trust --formula opencow42/tap/potassium`.
 
 ```bash
 brew tap opencow42/tap
