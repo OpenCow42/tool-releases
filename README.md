@@ -16,7 +16,7 @@ tag collisions.
 
 ## Current Artifacts
 
-- `artifacts/potassium/0.1.0/` - Potassium CLI `pot` 0.1.0 for macOS
+- `artifacts/potassium/0.2.0/` - Potassium CLI `pot` 0.2.0 for macOS
   universal, Linux x86_64, and Linux ARM64.
 
 ## Release Docs
